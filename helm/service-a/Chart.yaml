@@ -1,0 +1,4 @@
+apiVersion: v2
+name: service-a
+description: A demo microservice
+version: 0.1.0
